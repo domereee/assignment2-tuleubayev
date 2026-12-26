@@ -1,0 +1,18 @@
+{
+  "name": "assignment2-tuleubayev",
+  "version": "1.0.0",
+  "description": "Books JSON API with Express in an MVC structure (Assignment 2, variant 1)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "author": "Tuleubayev Damir",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
