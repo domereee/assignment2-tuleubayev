@@ -1,0 +1,47 @@
+[
+  {
+    "id": "a1f3c2d4-1b2c-4d5e-8f90-1a2b3c4d5e01",
+    "title": "1984",
+    "author": "George Orwell",
+    "year": 1949,
+    "isRead": true,
+    "createdAt": "2026-12-15T09:00:00.000Z",
+    "updatedAt": "2026-12-15T09:00:00.000Z"
+  },
+  {
+    "id": "a1f3c2d4-1b2c-4d5e-8f90-1a2b3c4d5e02",
+    "title": "Animal Farm",
+    "author": "George Orwell",
+    "year": 1945,
+    "isRead": false,
+    "createdAt": "2026-12-15T09:05:00.000Z",
+    "updatedAt": "2026-12-15T09:05:00.000Z"
+  },
+  {
+    "id": "a1f3c2d4-1b2c-4d5e-8f90-1a2b3c4d5e03",
+    "title": "The Master and Margarita",
+    "author": "Mikhail Bulgakov",
+    "year": 1967,
+    "isRead": true,
+    "createdAt": "2026-12-15T09:10:00.000Z",
+    "updatedAt": "2026-12-15T09:10:00.000Z"
+  },
+  {
+    "id": "a1f3c2d4-1b2c-4d5e-8f90-1a2b3c4d5e04",
+    "title": "Crime and Punishment",
+    "author": "Fyodor Dostoevsky",
+    "year": 1866,
+    "isRead": false,
+    "createdAt": "2026-12-15T09:15:00.000Z",
+    "updatedAt": "2026-12-15T09:15:00.000Z"
+  },
+  {
+    "id": "a1f3c2d4-1b2c-4d5e-8f90-1a2b3c4d5e05",
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "year": 2008,
+    "isRead": true,
+    "createdAt": "2026-12-15T09:20:00.000Z",
+    "updatedAt": "2026-12-15T09:20:00.000Z"
+  }
+]
